@@ -12,13 +12,13 @@ soluciones:
   - nombre: Denuncias y demandas
     equipo: [grecia-ixchajchal]
   - nombre: Medios de impugnación
-    equipo: [adriana-zarate]
+    equipo: [adriana-zarate, victor-gomez]
   - nombre: Análisis de sentencias de apelaciones y amparos
     equipo: [adriana-zarate]
   - nombre: Acceso a la información pública
     equipo: [adriana-zarate]
   - nombre: Gestión y revisión de expedientes
-    equipo: [alejandra-galvez]
+    equipo: [alejandra-galvez, victor-gomez]
   - nombre: Investigación legal
     equipo: [alejandra-galvez]
   - nombre: Control de plazos y audiencias

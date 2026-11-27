@@ -12,7 +12,7 @@ soluciones:
   - nombre: Escrituras públicas
     equipo: [grecia-ixchajchal]
   - nombre: Redacción de escrituras públicas y documentos privados
-    equipo: [sandra-chavez]
+    equipo: [sandra-chavez, victor-gomez]
   - nombre: Procesos de jurisdicción voluntaria
     equipo: [adriana-zarate]
   - nombre: Titulaciones supletorias

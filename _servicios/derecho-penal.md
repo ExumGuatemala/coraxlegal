@@ -10,15 +10,15 @@ imagen_ancho: 1920
 imagen_alto: 1280
 soluciones:
   - nombre: Defensa penal
-    equipo: [yamileth-ajxup]
+    equipo: [yamileth-ajxup, victor-gomez]
   - nombre: Hechos de tránsito, las 24 horas
     equipo: [grecia-ixchajchal]
   - nombre: Denuncias y querellas
-    equipo: [yamileth-ajxup]
+    equipo: [yamileth-ajxup, victor-gomez]
   - nombre: Juntas conciliatorias ante el Ministerio Público
-    equipo: [grecia-ixchajchal, yamileth-ajxup]
+    equipo: [grecia-ixchajchal, yamileth-ajxup, victor-gomez]
   - nombre: Representación en audiencias
-    equipo: [yamileth-ajxup]
+    equipo: [yamileth-ajxup, victor-gomez]
   - nombre: Procuración ante el Ministerio Público, juzgados e INACIF
     equipo: [yamileth-ajxup]
 ---
