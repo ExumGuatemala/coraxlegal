@@ -15,8 +15,8 @@
 
     {%- assign titulo_redes = page.titulo_redes | default: page.title | append: " | Corax Legal" -%}
     {%- assign descripcion_redes = page.descripcion_redes | default: page.description -%}
-    {%- comment -%} Imagen para redes: la de la página o la foto del perfil; si no hay (o es .svg), el logo {%- endcomment -%}
-    {%- assign imagen_pagina = page.imagen | default: page.foto -%}
+    {%- comment -%} Imagen para redes: la de la página, la foto de perfil o la foto principal; si no hay (o es .svg), el logo {%- endcomment -%}
+    {%- assign imagen_pagina = page.imagen | default: page.foto_perfil | default: page.foto -%}
     {%- if imagen_pagina contains ".svg" -%}{%- assign imagen_pagina = nil -%}{%- endif -%}
     {%- if imagen_pagina -%}
         {%- assign imagen_redes = imagen_pagina | absolute_url -%}
